@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe4ef"><title>Gửi Quỳnh Như 💗</title>
+<style>
+:root{--pink:#ff75a9;--deep:#d94d86;--ink:#71485b}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,'Trebuchet MS',sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff5f8,#ffe3ee 55%,#fff7ef);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.wrap{width:min(900px,92%);margin:auto;padding:28px 0 55px}
+header{text-align:center;margin:12px 0 25px}.pill{display:inline-block;background:white;border:1px solid #ffd0e1;border-radius:99px;padding:8px 16px;color:var(--deep)}
+h1{font-size:clamp(2rem,6vw,3.4rem);margin:13px 0 5px;color:var(--deep)}.sub{color:#986b7f}
+.card{background:#ffffffdf;border:1px solid white;border-radius:28px;box-shadow:0 18px 55px #d46d9822;padding:clamp(20px,4vw,38px);backdrop-filter:blur(8px)}
+.section{display:none;animation:rise .6s ease}.section.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+h2{text-align:center;color:var(--deep);font-size:clamp(1.5rem,4vw,2.2rem);margin:0 0 12px}
+.note{text-align:center;line-height:1.85;max-width:670px;margin:18px auto}
+.envelope{position:relative;width:min(290px,75vw);height:190px;margin:35px auto 24px;background:#ff9fc1;border-radius:12px;box-shadow:0 15px 28px #c85d852b;cursor:pointer}
+.envelope:before{content:"";position:absolute;inset:0;background:#ffc1d7;clip-path:polygon(0 0,50% 58%,100% 0);z-index:3;transform-origin:top;transition:transform .8s}
+.envelope:after{content:"";position:absolute;inset:0;background:#ff9fbe;clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%);border-radius:0 0 12px 12px}
+.envelope.open:before{transform:rotateX(180deg);z-index:0}.letter{position:absolute;z-index:2;left:7%;width:86%;height:155px;bottom:8px;background:#fffafc;border-radius:9px;padding:18px 12px;transition:transform .9s .15s}
+.envelope.open .letter{transform:translateY(-112px)}.letter strong{color:var(--deep)}.stamp{position:absolute;z-index:4;left:50%;top:55%;transform:translate(-50%,-50%);font-size:34px}
+.envelope.open .stamp{opacity:0}
+.primary,.secondary{padding:13px 24px;border-radius:99px;font-weight:700;transition:.2s}.primary{background:linear-gradient(135deg,#ff83b1,#e9508e);color:white;box-shadow:0 8px 20px #e9508e44}
+.secondary{background:#fff0f6;color:var(--deep);border:1px solid #ffd0e1}.primary:hover,.secondary:hover{transform:translateY(-2px)}
+.center,.choices{text-align:center}.choices{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}
+.photo{padding:7px;background:white;border-radius:18px;box-shadow:0 8px 22px #b85c7b1c;transform:rotate(var(--r));cursor:zoom-in;transition:.2s}
+.photo:hover{transform:rotate(0) scale(1.02)}.photo img{width:100%;height:clamp(180px,34vw,340px);object-fit:cover;display:block;border-radius:13px}
+.caption{text-align:center;padding:8px 2px 3px;font-size:.9rem;color:#a66e86}
+.music{position:fixed;right:14px;top:14px;z-index:10;background:white;border:1px solid #ffd0e1;color:var(--deep);border-radius:99px;padding:10px 15px;box-shadow:0 6px 18px #b85c7b22}
+.final{text-align:center;padding:22px 8px}.big{font-size:65px;animation:pulse 1.2s infinite}@keyframes pulse{50%{transform:scale(1.15)}}
+.fb{display:inline-flex;align-items:center;gap:10px;background:#1877f2;color:white;text-decoration:none;padding:13px 22px;border-radius:99px;font-weight:700}
+.fb i{width:26px;height:26px;border-radius:50%;background:white;color:#1877f2;font:bold 22px Arial;display:grid;place-items:center;font-style:normal}
+.float{position:fixed;bottom:-30px;pointer-events:none;z-index:0;animation:up linear forwards;opacity:.75}@keyframes up{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+footer{text-align:center;margin-top:24px;color:#b17c94;font-size:.85rem}
+.lightbox{display:none;position:fixed;inset:0;background:#321421dd;z-index:30;align-items:center;justify-content:center;padding:20px}.lightbox.show{display:flex}
+.lightbox img{max-width:92vw;max-height:88vh;border-radius:18px}.close{position:absolute;right:20px;top:18px;background:#ffffff33;color:white;border-radius:50%;width:42px;height:42px;font-size:25px}
+@media(max-width:520px){.gallery{gap:9px}.photo{padding:5px}.photo img{height:220px}.card{border-radius:22px}}
+</style></head><body>
+<button class="music" id="musicBtn">♫ Bật nhạc</button><div class="wrap">
+<header><span class="pill">Một điều nhỏ xinh dành cho em ✿</span><h1>Quỳnh Như ơi! 💗</h1><p class="sub">Có một bí mật Anh muốn gửi đến em...</p></header>
+<main class="card">
+<section class="section active" id="intro"><div class="center"><h2>Gửi em một chiếc thư nhỏ 💌</h2><p class="note">Chạm vào phong thư để mở món quà bí mật nhé!</p>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Mở phong thư"><div class="letter"><strong>Gửi Bé Yêu,</strong><br>Trong này có điều Anh muốn nói...<br>💗</div><div class="stamp">💖</div></div>
+<button class="primary" id="openBtn">Mở thư của Anh ✉️</button></div></section>
+<section class="section" id="letterSection"><h2>Gửi Quỳnh Như xinh yêu 🌷</h2>
+<p class="note">Anh không biết phải bắt đầu thế nào để nói hết những điều trong lòng. Chỉ vừa mới nhắn tin đây thôi nhưng anh lại thích sự dễ thương và cả những điều rất bình thường ở em.<br><br>Anh không hứa sẽ làm mọi thứ thật hoàn hảo, nhưng Anh muốn được quan tâm, lắng nghe và cùng em tạo nên thật nhiều kỷ niệm đáng yêu.<br><br><strong>Quỳnh Như có đồng ý cho Anh một cơ hội được tìm hiểu em không? 💗</strong></p>
+<h2>Những khoảnh khắc đáng yêu của em 📸</h2><div class="gallery">
+<div class="photo" style="--r:-1deg"><img src="images/Quỳnh Như 1.jpg" alt="Quỳnh Như bên những chú gấu bông"><div class="caption">Một chiếc ôm thật ấm 🧸</div></div>
+<div class="photo" style="--r:1deg"><img src="images/Quỳnh Như 2.jpg" alt="Quỳnh Như trong khung cảnh dễ thương"><div class="caption">Dễ thương quá trời 💞</div></div>
+<div class="photo" style="--r:1deg"><img src="images/Quỳnh Như 3.jpg" alt="Quỳnh Như ôm gấu trắng"><div class="caption">Nụ cười Anh thích 🤍</div></div>
+<div class="photo" style="--r:-1deg"><img src="images/Quỳnh Như 4.jpg" alt="Quỳnh Như cùng những chú gấu bông"><div class="caption">Lưu lại một chút đáng yêu 🌸</div></div></div>
+<div class="choices"><button class="primary" id="yesBtn">Đồng ý ❤️</button><button class="secondary" id="noBtn">Để Em suy nghĩ 🙈</button></div>
+<p class="sub" style="text-align:center;font-size:.88rem">Dù câu trả lời thế nào, Anh vẫn trân trọng cảm xúc của em.</p></section>
+<section class="section" id="success"><div class="final"><div class="big">💖</div><h2>Yayyy! Cảm ơn Bé nhoa! 🥰</h2>
+<p class="note">Anh vui lắm khi em đã đồng ý. Mong rằng từ hôm nay, chúng ta sẽ có thêm thật nhiều câu chuyện đẹp, những tiếng cười và những kỷ niệm thật đáng nhớ nhé!</p>
+<p class="note"><strong>À, Anh còn một điều muốn nhắn em nữa...</strong><br>Bấm vào biểu tượng Facebook bên dưới để trả lời cho anh biết là em đồng ý hay không nhé!! 💌</p>
+<a class="fb" id="facebookLink" href="https://www.facebook.com/Dylan2k4" target="_blank" rel="noopener noreferrer"><i>f</i>Mở Facebook</a>
+<p class="sub">Anh gửi em thật nhiều yêu thương 💗</p><button class="secondary" id="againBtn">Đọc lại lá thư</button></div></section>
+</main><footer>Made with ♡ just for Quỳnh Như</footer></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true"><button class="close" id="closeLightbox">×</button><img id="largePhoto" alt="Ảnh Quỳnh Như"></div>
+<script>
+const $=id=>document.getElementById(id);
+function show(id){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function openLetter(){$('envelope').classList.add('open');setTimeout(()=>show('letterSection'),950);}
+$('openBtn').onclick=openLetter;$('envelope').onclick=openLetter;
+$('envelope').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}};
+$('yesBtn').onclick=()=>{show('success');for(let i=0;i<28;i++)setTimeout(floatHeart,i*90);};
+$('againBtn').onclick=()=>{$('envelope').classList.remove('open');show('intro');};
+$('noBtn').onclick=()=>{$('noBtn').textContent='Cho Em thêm chút thời gian nha 🙈';$('noBtn').animate([{transform:'translateX(0)'},{transform:'translateX(-12px)'},{transform:'translateX(12px)'},{transform:'translateX(0)'}],{duration:350});};
+document.querySelectorAll('.photo img').forEach(img=>img.onclick=()=>{$('largePhoto').src=img.src;$('lightbox').classList.add('show');});
+function closeBox(){$('lightbox').classList.remove('show');}$('closeLightbox').onclick=closeBox;$('lightbox').onclick=e=>{if(e.target===$('lightbox'))closeBox();};document.onkeydown=e=>{if(e.key==='Escape')closeBox();};
+let ctx=null,playing=false,timer=null,index=0;const melody=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,698.46,523.25,659.25,698.46,587.33];
+function note(f,d=.48){if(!ctx)return;let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.07,ctx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+d);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+d+.03);}
+$('musicBtn').onclick=async()=>{if(playing){clearInterval(timer);playing=false;$('musicBtn').textContent='♫ Bật nhạc';return;}try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')await ctx.resume();const tick=()=>{note(melody[index%melody.length]);if(index%3===0)note(melody[index%melody.length]/2,.8);index++;};tick();timer=setInterval(tick,520);playing=true;$('musicBtn').textContent='♫ Tắt nhạc';}catch(e){alert('Trình duyệt chưa hỗ trợ phát nhạc.');}};
+function floatHeart(){let el=document.createElement('div');el.className='float';el.textContent=['💗','💕','♡','🌸','💖'][Math.floor(Math.random()*5)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(16+Math.random()*22)+'px';let d=6+Math.random()*6;el.style.animationDuration=d+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),d*1000);}
+setInterval(floatHeart,850);
+</script></body></html>
